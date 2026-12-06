@@ -1,0 +1,307 @@
+{
+  "_source": "https://www.ajuniorvc.com/portfolio",
+  "_captured": "2026-12-05",
+  "_note": "Copied exactly as shown on the ajvc portfolio page on the capture date. The page may load more companies than this snapshot captured; re-check before relying on the count.",
+  "companies": [
+    {
+      "name": "Mindcase",
+      "slug": "mindcase",
+      "city": "Delhi NCR",
+      "cohort": "24C1",
+      "one_liner": "Helping companies make better decisions with actionable data intelligence",
+      "tags": [
+        "AI",
+        "Commerce"
+      ],
+      "ajvc_profile_url": "https://www.ajuniorvc.com/portfolio-companies/mindcase"
+    },
+    {
+      "name": "Handy Panda",
+      "slug": "handy-panda",
+      "city": "Delhi NCR",
+      "cohort": "25C1",
+      "one_liner": "Quick commerce platform for construction materials",
+      "tags": [
+        "B2B",
+        "Construction"
+      ],
+      "ajvc_profile_url": "https://www.ajuniorvc.com/portfolio-companies/handy-panda"
+    },
+    {
+      "name": "Iztri",
+      "slug": "iztri",
+      "city": "Bengaluru",
+      "cohort": "25C1",
+      "one_liner": "Tech-driven garment care service brand",
+      "tags": [
+        "Consumer Tech",
+        "Services"
+      ],
+      "ajvc_profile_url": "https://www.ajuniorvc.com/portfolio-companies/iztri"
+    },
+    {
+      "name": "Bubble Me",
+      "slug": "bubble-me",
+      "city": "Chandigarh",
+      "cohort": "25C2",
+      "one_liner": "India’s 1st magnesium-driven wellness brand for sleep, stress & muscle recovery rituals.",
+      "tags": [
+        "D2C",
+        "Wellness"
+      ],
+      "ajvc_profile_url": "https://www.ajuniorvc.com/portfolio-companies/bubble-me"
+    },
+    {
+      "name": "Alchemic",
+      "slug": "alchemic",
+      "city": "Bengaluru",
+      "cohort": "25C1",
+      "one_liner": "OS for AI-powered market research",
+      "tags": [
+        "AI",
+        "Market Research"
+      ],
+      "ajvc_profile_url": "https://www.ajuniorvc.com/portfolio-companies/alchemic"
+    },
+    {
+      "name": "Mithila Foods",
+      "slug": "mithila-foods",
+      "city": "Ranchi",
+      "cohort": "25C1",
+      "one_liner": "Internet first FMCG brand bringing regional taste home",
+      "tags": [
+        "D2C",
+        "Food"
+      ],
+      "ajvc_profile_url": "https://www.ajuniorvc.com/portfolio-companies/mithila-foods"
+    },
+    {
+      "name": "Jaagruk Bharat",
+      "slug": "jaagruk-bharat",
+      "city": "Delhi",
+      "cohort": "25C1",
+      "one_liner": "India’s trusted digital helpdesk",
+      "tags": [
+        "Consumer Tech",
+        "Government"
+      ],
+      "ajvc_profile_url": "https://www.ajuniorvc.com/portfolio-companies/jaagruk-bharat"
+    },
+    {
+      "name": "Caredale",
+      "slug": "caredale",
+      "city": "Bengaluru",
+      "cohort": "25C1",
+      "one_liner": "Tech-driven water wellness for every home",
+      "tags": [
+        "D2C",
+        "Health"
+      ],
+      "ajvc_profile_url": "https://www.ajuniorvc.com/portfolio-companies/caredale"
+    },
+    {
+      "name": "MoroMaa",
+      "slug": "moromaa",
+      "city": "Mumbai",
+      "cohort": "26C1",
+      "one_liner": "Ancient Hammam ingredients. From Morocco to you.",
+      "tags": [
+        "D2C",
+        "Beauty"
+      ],
+      "ajvc_profile_url": "https://www.ajuniorvc.com/portfolio-companies/moromaa"
+    },
+    {
+      "name": "Slayd",
+      "slug": "slayd",
+      "city": "Bengaluru",
+      "cohort": "25C2",
+      "one_liner": "GenZ focussed AI-driven fashion discovery and assistance platform",
+      "tags": [
+        "AI",
+        "Apparel"
+      ],
+      "ajvc_profile_url": "https://www.ajuniorvc.com/portfolio-companies/slayd"
+    },
+    {
+      "name": "Beijan",
+      "slug": "beijan",
+      "city": "Hyderabad",
+      "cohort": "26C1",
+      "one_liner": "Unjammable defence robotics",
+      "tags": [
+        "Defense",
+        "Robotics"
+      ],
+      "ajvc_profile_url": "https://www.ajuniorvc.com/portfolio-companies/beijan"
+    },
+    {
+      "name": "Wudhomes",
+      "slug": "wudhomes",
+      "city": "Bengaluru",
+      "cohort": "25C2",
+      "one_liner": "Design-led contemporary furniture brand",
+      "tags": [
+        "D2C",
+        "Home"
+      ],
+      "ajvc_profile_url": "https://www.ajuniorvc.com/portfolio-companies/wudhomes"
+    },
+    {
+      "name": "Kinetic Age",
+      "slug": "kinetic-age",
+      "city": "Bengaluru",
+      "cohort": "26C1",
+      "one_liner": "Doctor-led, at-home preventive health program for Indian seniors",
+      "tags": [
+        "Consumer Tech",
+        "Health"
+      ],
+      "ajvc_profile_url": "https://www.ajuniorvc.com/portfolio-companies/kinetic-age"
+    },
+    {
+      "name": "Unveilr",
+      "slug": "unveilr",
+      "city": "Mumbai",
+      "cohort": "26C1",
+      "one_liner": "Unveilr AI is a managed service and the focus is to get leads from AI and Google Searches.",
+      "tags": [
+        "AI",
+        "Services"
+      ],
+      "ajvc_profile_url": "https://www.ajuniorvc.com/portfolio-companies/unveilr"
+    },
+    {
+      "name": "Island Beauty",
+      "slug": "island-beauty",
+      "city": "Delhi",
+      "cohort": "25C2",
+      "one_liner": "Barrier-first skincare shaped by Korean formulation and tailored for Indian skin",
+      "tags": [
+        "D2C",
+        "Beauty"
+      ],
+      "ajvc_profile_url": "https://www.ajuniorvc.com/portfolio-companies/island-beauty"
+    },
+    {
+      "name": "Multibagg AI",
+      "slug": "multibagg-ai",
+      "city": "Bengaluru",
+      "cohort": "25C1",
+      "one_liner": "AI-powered Stock Research & Analysis Platform",
+      "tags": [
+        "AI",
+        "Finance"
+      ],
+      "ajvc_profile_url": "https://www.ajuniorvc.com/portfolio-companies/multibagg-ai"
+    },
+    {
+      "name": "Finanjo",
+      "slug": "finanjo",
+      "city": "Jaipur",
+      "cohort": "25C1",
+      "one_liner": "Helping India understand money with clear, actionable insights.",
+      "tags": [
+        "Consumer Tech",
+        "Finance"
+      ],
+      "ajvc_profile_url": "https://www.ajuniorvc.com/portfolio-companies/finanjo"
+    },
+    {
+      "name": "Nuyug",
+      "slug": "nuyug",
+      "city": "Delhi NCR",
+      "cohort": "24C1",
+      "one_liner": "Premium, lightweight and skin-friendly fashion jewellery",
+      "tags": [
+        "D2C",
+        "Jewellery"
+      ],
+      "ajvc_profile_url": "https://www.ajuniorvc.com/portfolio-companies/nuyug"
+    },
+    {
+      "name": "Thread Factory",
+      "slug": "thread-factory",
+      "city": "Delhi NCR",
+      "cohort": "24C1",
+      "one_liner": "Algorithm-driven B2B apparel marketplace for unorganised retailers",
+      "tags": [
+        "B2B",
+        "Apparel"
+      ],
+      "ajvc_profile_url": "https://www.ajuniorvc.com/portfolio-companies/thread-factory"
+    },
+    {
+      "name": "Figtree",
+      "slug": "figtree",
+      "city": "Mumbai",
+      "cohort": "25C1",
+      "one_liner": "A network of micro-pharmacies serving hyperlocal households as repeats",
+      "tags": [
+        "Consumer Tech",
+        "Health"
+      ],
+      "ajvc_profile_url": "https://www.ajuniorvc.com/portfolio-companies/figtree"
+    },
+    {
+      "name": "GaadiMech",
+      "slug": "gaadimech",
+      "city": "Jaipur",
+      "cohort": "24C1",
+      "one_liner": "India’s fastest, most transparent 90-minute car servicing platform",
+      "tags": [
+        "Consumer Tech",
+        "Auto"
+      ],
+      "ajvc_profile_url": "https://www.ajuniorvc.com/portfolio-companies/gaadimech"
+    },
+    {
+      "name": "Dialflo",
+      "slug": "dialflo",
+      "city": "Bengaluru",
+      "cohort": "25C2",
+      "one_liner": "AI Voice Agent for Recruitment and Staffing",
+      "tags": [
+        "AI",
+        "Recruitment"
+      ],
+      "ajvc_profile_url": "https://www.ajuniorvc.com/portfolio-companies/dialflo"
+    },
+    {
+      "name": "Scooter",
+      "slug": "scooter",
+      "city": "Pune",
+      "cohort": "25C2",
+      "one_liner": "AI-powered platform that helps companies find and hire the right sales talent",
+      "tags": [
+        "AI",
+        "Recruitment"
+      ],
+      "ajvc_profile_url": "https://www.ajuniorvc.com/portfolio-companies/scooter"
+    },
+    {
+      "name": "Faraday",
+      "slug": "faraday",
+      "city": "Mumbai",
+      "cohort": "24C1",
+      "one_liner": "Hypercontextualized email reimagined with AI",
+      "tags": [
+        "AI",
+        "Consumer"
+      ],
+      "ajvc_profile_url": "https://www.ajuniorvc.com/portfolio-companies/faraday"
+    },
+    {
+      "name": "Chop Finance",
+      "slug": "chop",
+      "city": "Guwahati",
+      "cohort": "24C1",
+      "one_liner": "Generative AI platform for finance and accounting professionals",
+      "tags": [
+        "AI",
+        "Finance"
+      ],
+      "ajvc_profile_url": "https://www.ajuniorvc.com/portfolio-companies/chop"
+    }
+  ]
+}
