@@ -18,9 +18,20 @@ def setting(name: str, default: str) -> str:
     value = os.getenv(name)
     return value if value and value.strip() else default
 
+
+def database_url(url: str) -> str:
+    """Use the psycopg 3 driver for Postgres URLs written without one.
+    Hosts such as Render give "postgresql://..." (or the older "postgres://..."); SQLAlchemy reads
+    those as psycopg2, which is not installed. This project uses psycopg 3 (requirements.txt)."""
+    for prefix in ("postgres://", "postgresql://"):
+        if url.startswith(prefix):
+            return "postgresql+psycopg://" + url[len(prefix):]
+    return url
+
+
 # SQLite is the default so the project runs with zero setup.
-# docker-compose sets DATABASE_URL to Postgres.
-DATABASE_URL = setting("DATABASE_URL", "sqlite:///./factbook.db")
+# docker-compose and Render set DATABASE_URL to Postgres.
+DATABASE_URL = database_url(setting("DATABASE_URL", "sqlite:///./factbook.db"))
 
 # Which model provider to use: "groq" (default) or "anthropic".
 LLM_PROVIDER = setting("LLM_PROVIDER", "groq").lower()
