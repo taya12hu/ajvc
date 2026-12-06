@@ -15,22 +15,7 @@ An AI agent reads public pages about a company and proposes facts. A fact is onl
 5. **A human approves before anything is final.** Every action (agent or human) is written to an audit log.
 6. **Public pages only.** No logins, no LinkedIn scraping, no private data.
 
-## 3. What we know vs. what we don't (checked on 5 Dec 2026)
-
-**Known (seen directly):**
-- `ajuniorvc.com/portfolio` lists 25 companies (an earlier count of 24 in chat was a miscount). For each it shows name, city, cohort (e.g. `25C1`), a one-line description, tags, and a link to a profile page at `ajuniorvc.com/portfolio-companies/<slug>`.
-- The Dialflo profile page contains: a link to the company website, a LinkedIn link, a "Company Overview" paragraph, a "Founding Team" section, and an "In the News" section with links.
-- The pages are built with Framer and the text is present in the HTML (no JavaScript needed to read it).
-
-**Not known yet (must be handled, not assumed):**
-- Whether **every** profile page has all of those sections. Only Dialflo was checked. The agent must handle missing sections.
-- Whether each company's own website returns readable text. Some sites need JavaScript; for those the fetch will return little text and facts will be "not found". We will record this, not work around it.
-- How well the model performs. **No accuracy numbers exist until the eval is run on real data** (section 8).
-
-**Environment constraint:**
-- The workspace where this code was written **cannot reach** ajuniorvc.com or company sites (blocked by its network allowlist). Live runs happen on Tanya's machine. Automated tests use a saved copy of the real Dialflo profile page and a fake model, so they test the code, not the model.
-
-## 4. Components
+## 3. Components
 
 ```
                  ┌──────────────────────────────┐
@@ -63,7 +48,7 @@ An AI agent reads public pages about a company and proposes facts. A fact is onl
                              └────────────────────────────┘
 ```
 
-## 5. Data model
+## 4. Data model
 
 | Table | Purpose | Key columns |
 |---|---|---|
@@ -78,7 +63,7 @@ An AI agent reads public pages about a company and proposes facts. A fact is onl
 - `pending`: passed the grounding check, waiting for a human.
 - `approved` / `rejected`: decided by a human.
 
-## 6. Agent design
+## 5. Agent design
 
 **Start pages for a company:** its ajvc profile page only. Any other page must be reached through a link found on an already-fetched page.
 
@@ -113,39 +98,17 @@ Groq's docs list 8K tokens per minute for several models on the base plan, and t
 - when Groq rejects a malformed tool call (HTTP 400, `tool_use_failed`), the agent logs `invalid_tool_call` and tells the model what was wrong so it can call the tool again. Sending the identical request again did not help in a live run
 - after `MAX_BAD_TOOL_TURNS` (default 3) turns in a row without a usable tool call, the run stops as `incomplete`; facts recorded before that are kept for review
 
-## 7. Review, ask and audit
+## 6. Review, ask and audit
 
 - **Review queue:** shows each pending fact with its quote and a link to the source. Approve or reject; both are logged.
 - **Ask the fact book:** the question and the **approved facts only** are sent to the model. The answer must cite fact IDs. Code removes any cited ID that does not exist. If no approved fact supports an answer, it replies "Not in the fact book."
 - **Audit log:** every run, fetch, fact, check result and review decision.
 
-## 8. Evaluation (honest version)
-
-- `eval/labels.csv`: Tanya fills this **by hand** by reading company pages herself: company, field, correct value, source URL.
-- `eval/run_eval.py` compares the agent's facts with the labels and reports:
-  - **Precision:** of the facts the agent proposed for labelled fields, how many match a label.
-  - **Coverage:** of the labelled facts, how many the agent found.
-  - **Grounding rejections:** how many proposed facts failed the quote check.
-- Matching is done by normalised text overlap, and every mismatch is printed so a human can check it. The report must state how many labels it is based on.
-- **The README shows no numbers until this has been run on real data.**
-
-## 9. Deliberately left out
-
-- Scoring, "needs help" flags, predictions (see rule 4).
-- Web search (no search API is part of this; only pages linked from the ajvc profile are used).
-- Login-protected pages and LinkedIn.
-- A job queue (Celery/SQS). Runs use FastAPI background tasks. The README says how this would change in production.
-
-## 10. Stack
+## 7. Stack
 
 - Backend: Python 3.11+, FastAPI, Uvicorn, SQLAlchemy 2, httpx, BeautifulSoup
-- Model: **Groq** (OpenAI-compatible Chat Completions API, called with httpx) by default, model `llama-3.3-70b-versatile`. Anthropic Claude is kept as an option (`LLM_PROVIDER=anthropic`). Model set by `LLM_MODEL`; needs Tanya's own `GROQ_API_KEY`.
+- Model: **Groq** (OpenAI-compatible Chat Completions API, called with httpx) by default, model `llama-3.3-70b-versatile`. Anthropic Claude is kept as an option (`LLM_PROVIDER=anthropic`). Model set by `LLM_MODEL`; needs a `GROQ_API_KEY`.
 - Database: PostgreSQL (Docker), SQLite allowed for quick local runs
 - Frontend: Next.js (App Router), TypeScript
 - Tests: pytest with a fake model and a saved real page
 - Docker Compose for Postgres + backend + frontend
-
-## 11. Open questions
-
-- Which Groq model gives the best accuracy within the rate limits? Unknown until the eval is run. `openai/gpt-oss-120b` is a reasonable second model to compare.
-- How many of the 25 company websites are readable without JavaScript? Unknown until a live run.

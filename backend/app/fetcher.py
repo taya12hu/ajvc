@@ -1,4 +1,4 @@
-"""Fetch public pages for the agent, with the limits from ARCHITECTURE.md section 6.
+"""Fetch public pages for the agent, with the limits from ARCHITECTURE.md section 5.
 
 - Only allowed domains (ajuniorvc.com + external domains linked from the company's ajvc profile).
 - Social / newsletter domains are never fetched.

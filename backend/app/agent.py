@@ -1,6 +1,6 @@
 """The fact-finding agent for one company.
 
-Flow (ARCHITECTURE.md section 6):
+Flow (ARCHITECTURE.md section 5):
 1. Code (not the model) fetches the company's ajvc profile page and allows the external
    domains it links to.
 2. The model reads it and may fetch up to MAX_PAGES_PER_RUN pages in total.

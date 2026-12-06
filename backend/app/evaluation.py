@@ -1,4 +1,4 @@
-"""Compare the agent's facts with hand-made labels (ARCHITECTURE.md section 8).
+"""Compare the agent's facts with hand-made labels (see eval/README.md).
 
 Labels come from eval/labels.csv, filled in by a person reading the companies' own pages.
 Only companies that have labels AND at least one completed run are scored.

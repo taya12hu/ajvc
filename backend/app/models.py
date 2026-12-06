@@ -10,7 +10,7 @@ def utcnow() -> datetime:
     return datetime.now(timezone.utc)
 
 
-# The fixed list of fields the agent may record. See ARCHITECTURE.md section 6.
+# The fixed list of fields the agent may record. See ARCHITECTURE.md section 5.
 FIELDS = [
     "website",
     "what_they_do",

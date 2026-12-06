@@ -1,4 +1,4 @@
-"""Answer questions using approved facts only (ARCHITECTURE.md section 7)."""
+"""Answer questions using approved facts only (ARCHITECTURE.md section 6)."""
 import re
 
 from sqlalchemy import select
